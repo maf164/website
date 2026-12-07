@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { reference } from '../data/reference';
+---
+<Base title="Reference" current="reference" description="Resources Matthew Lansdell likes to use, by topic.">
+  <main class="card">
+    <div class="meta"><span>CALL NO. 028 L</span><span class="ref-stamp">REFERENCE · DO NOT REMOVE</span></div>
+    <div class="section-head"><h1 style="font-size: 32px">Reference</h1></div>
+    <p class="intro">[A line about what this shelf is.]</p>
+  </main>
+
+  {reference.map((section, i) => (
+    <section class={`card${i === reference.length - 1 ? ' punched' : ''}`} aria-labelledby={`ref-${i}`}>
+      <div class="section-head"><h2 id={`ref-${i}`}>{section.topic.toUpperCase()}</h2></div>
+      {section.note && <p class="ref-note">{section.note}</p>}
+      <div class="ledger ref">
+        <div class="row head" aria-hidden="true"><span>TITLE</span><span>NOTES</span><span>TYPE</span></div>
+        {section.items.map((item) => (
+          <div class="row">
+            <span>{item.url ? <a href={item.url} rel="noopener">{item.title}</a> : item.title}</span>
+            <span>{item.note}</span>
+            <span>{item.type}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  ))}
+</Base>
