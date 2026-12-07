@@ -110,11 +110,11 @@ footer.site { display: flex; justify-content: space-between; flex-wrap: wrap; ga
 /* Reference page */
 .ref-stamp { color: var(--red-hover); border: 1.5px solid var(--red-hover); padding: 2px 8px; transform: rotate(2deg); font-size: 12px; letter-spacing: 0.08em; }
 .ref-note { margin: -6px 0 0; font-size: 14px; color: var(--ink-soft); }
-.ledger.ref .row { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr) 80px; }
+.ledger.ref .row { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr) 100px; }
 .ledger.ref .row > span:first-child { font-size: 17px; }
 .ledger.ref .row > span:nth-child(2) { font-size: 14px; color: var(--ink-soft); }
 @media (max-width: 560px) {
-  .ledger.ref .row { grid-template-columns: minmax(0, 1fr) 64px; }
+  .ledger.ref .row { grid-template-columns: minmax(0, 1fr) 88px; }
   .ledger.ref .row > span:first-child { grid-column: 1; grid-row: 1; padding-bottom: 0; border-right: 1px solid var(--red); }
   .ledger.ref .row > span:nth-child(2) { grid-column: 1; grid-row: 2; padding: 2px 12px 10px 0; font-size: 14px; }
   .ledger.ref .row > span:last-child { grid-column: 2; grid-row: 1 / span 2; }

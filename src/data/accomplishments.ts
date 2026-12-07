@@ -10,7 +10,7 @@ export const accomplishments = [
     years: '2019 – 2026',
     monogram: 'JPMC',
     items: [
-      { icon: 'role', text: 'Joined as a first year analyst and left as a Vice President and Lead Data Scientist' },
+      { icon: 'role', text: 'Joined as a first-year analyst and left as a Vice President and Lead Data Scientist' },
       { icon: 'flag', text: 'First data scientist and founding member of the JPMC Center for Economic Intelligence' },
       { icon: 'patent', text: 'Awarded a patent for distributed entity linkage' },
       { icon: 'people', text: 'Planned and delivered the very first class of data science interns at Chase and established it as a standard yearly program' },
@@ -24,7 +24,7 @@ export const accomplishments = [
     items: [
       { icon: 'degree', text: 'Graduated with a First Class honours degree in Psychology and Philosophy' },
       { icon: 'award', text: 'Awarded the Malcolm Jeeves Award for Top Performer in Senior Honours Psychology' },
-      { icon: 'award', text: 'Received honorary life membership from the Students Union for extraordinary contributions to enhancing the student experience' },
+      { icon: 'award', text: 'Received honorary life membership from the Students\' Association for extraordinary contributions to enhancing the student experience' },
     ],
   },
 ];
