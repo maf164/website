@@ -100,3 +100,7 @@ footer.site { display: flex; justify-content: space-between; flex-wrap: wrap; ga
 .essays-note { font-size: 17px; line-height: 1.7; }
 .essays-note > p:last-child { margin-bottom: 0; }
 .essays-note .signoff { font-family: var(--mono); font-weight: 500; }
+.prose ul, .prose ol { padding-left: 22px; }
+.prose li { margin-bottom: 8px; }
+.prose li > ul { margin-top: 8px; }
+.prose img { display: block; margin: 0 auto 18px; }
