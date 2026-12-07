@@ -1,7 +1,7 @@
 ---
 title: "You may be able to do for me, you may be able to think for me, but you cannot feel for me"
 date: 2026-03-01
-shelf: "AI"
+shelf: "PHIL."
 ---
 
 ![Vintage Old World Map And Ships Free Stock Photo - Public Domain Pictures](https://substack-post-media.s3.amazonaws.com/public/images/6a7e89c0-1038-4bf3-9bb1-f7eaf0912388_615x615.jpeg)

@@ -1,7 +1,7 @@
 ---
 title: "Camus, Sisyphus, and AI"
 date: 2025-10-12
-shelf: "PHIL."
+shelf: "BOOKS"
 ---
 
 ![Like Sisyphus, Are We Engaging in the Futile? - outreachmagazine.com](https://substack-post-media.s3.amazonaws.com/public/images/0e64b908-64cf-4b07-a8b2-f8d73674869c_1021x640.jpeg)

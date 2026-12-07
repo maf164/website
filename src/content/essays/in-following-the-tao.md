@@ -1,7 +1,7 @@
 ---
 title: "In following the Tao, each day something is lost"
 date: 2025-11-23
-shelf: "PHIL."
+shelf: "BOOKS"
 ---
 
 ![Peaceful Stream Flowing through the Woods · Free Stock Photo](https://substack-post-media.s3.amazonaws.com/public/images/07cd68b9-50a8-4d1d-8764-a89146d9ac7b_1125x750.jpeg)
