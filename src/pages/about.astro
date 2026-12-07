@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { accomplishments } from '../data/accomplishments';
+import Icon from '../components/Icon.astro';
 ---
 <Base title="About" current="about">
   <main class="card">
@@ -26,7 +27,7 @@ import { accomplishments } from '../data/accomplishments';
         </div>
         <div class="ledger acc">
           {group.items.map((item) => (
-            <div class="row"><span>{item.text}</span></div>
+            <div class="row"><span>{item.icon && <Icon name={item.icon} />}<span>{item.text}</span></span></div>
           ))}
         </div>
       </div>
