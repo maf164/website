@@ -13,7 +13,7 @@ export const accomplishments = [
       { icon: 'role', text: 'Joined as a first year analyst and left as a Vice President and Lead Data Scientist' },
       { icon: 'flag', text: 'First data scientist and founding member of the JPMC Center for Economic Intelligence' },
       { icon: 'patent', text: 'Awarded a patent for distributed entity linkage' },
-      { icon: 'people', text: 'Planned and delivered the very first class of data science interns at Chase and helped establish it as a standard yearly program' },
+      { icon: 'people', text: 'Planned and delivered the very first class of data science interns at Chase and established it as a standard yearly program' },
       { icon: 'heart', text: 'Helped establish several JPMC Data for Good programs, including recruiting hackathons and workshops for non-profits' },
     ],
   },
