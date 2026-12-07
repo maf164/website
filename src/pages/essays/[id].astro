@@ -17,6 +17,7 @@ const minutes = Math.max(1, Math.round(words / 230));
 ---
 <Base paper title={essay.data.title} description={essay.data.description} current="essays">
   <article class="card punched">
+    <div class="meta"><span>ESSAY NO. {String(number).padStart(3, '0')}</span></div>
     <header class="essay-head">
       <h1>{essay.data.title}</h1>
       <div class="byline">
