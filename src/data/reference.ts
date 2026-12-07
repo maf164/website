@@ -16,7 +16,7 @@ export const reference = [
     items: [
       { title: 'MIT OpenCourseWare Intro to Data Science', url: 'https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/', note: 'Great overview of the core components of data science, including some useful computing theory.', type: 'COURSE' },
       { title: 'Seeing Theory (Statistics)', url: 'https://seeing-theory.brown.edu', note: 'This website does an excellent job creating intuitive visuals for a variety of statistical concepts.', type: 'WEBSITE' },
-      { title: 'Data Science from Scratch', url: 'https://www.oreilly.com/library/view/data-science-from/9781492041122/', note: 'Great book if you want to get under the hood of machine learning; a great way to build true understanding.', type: 'BOOK' },
+      { title: 'Data Science from Scratch', url: 'https://www.oreilly.com/library/view/data-science-from/9781492041122/', note: 'Great book if you want to get under the hood of machine learning; a good way to build real understanding.', type: 'BOOK' },
       { title: 'The Lady Tasting Tea', url: 'https://en.wikipedia.org/wiki/The_Lady_Tasting_Tea', note: 'Excellent book on the history of statistics. Learning about the people behind the theory helps bring the field to life.', type: 'BOOK' },
     ],
   },
