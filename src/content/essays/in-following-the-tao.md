@@ -1,6 +1,6 @@
 ---
-title: "In Following the Tao, Each Day Something Is Lost"
-date: 2025-11-01
+title: "In following the Tao, each day something is lost"
+date: 2025-11-23
 shelf: "PHIL."
 ---
 

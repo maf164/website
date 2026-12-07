@@ -1,6 +1,6 @@
 ---
-title: "Being in Neutral"
-date: 2026-11-01
+title: "Being in neutral"
+date: 2026-11-08
 shelf: "PHIL."
 ---
 

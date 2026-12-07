@@ -1,6 +1,6 @@
 ---
 title: "Camus, Sisyphus, and AI"
-date: 2025-10-01
+date: 2025-10-12
 shelf: "PHIL."
 ---
 

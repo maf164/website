@@ -1,6 +1,6 @@
 ---
-title: "A Reflection on Someone Else's Best Day"
-date: 2025-09-01
+title: "A reflection on someone else’s best day of their life"
+date: 2025-09-28
 shelf: "LIFE"
 ---
 

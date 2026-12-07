@@ -1,6 +1,6 @@
 ---
-title: "Some New Year's Perspective from Poor Richard"
-date: 2026-01-01
+title: "Some New Year's perspective from Poor Richard"
+date: 2026-01-11
 shelf: "BOOKS"
 ---
 

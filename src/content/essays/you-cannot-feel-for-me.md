@@ -1,5 +1,5 @@
 ---
-title: "Thou May Be Able to Do for Me"
+title: "You may be able to do for me, you may be able to think for me, but you cannot feel for me"
 date: 2026-03-01
 shelf: "AI"
 ---
