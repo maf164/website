@@ -8,7 +8,7 @@ export const accomplishments = [
     years: '2019 – 2026',
     monogram: 'JPMC',
     items: [
-      { text: 'Left as a Vice President and Lead Data Scientist' },
+      { text: 'Joined as a first year analyst and left as a Vice President and Lead Data Scientist' },
       { text: 'First data scientist and founding member of the JPMC Center for Economic Intelligence' },
       { text: 'Awarded a patent for distributed entity linkage' },
       { text: 'Planned and delivered the very first class of data science interns at Chase and helped establish it as a standard yearly program' },
