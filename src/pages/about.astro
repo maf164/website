@@ -1,12 +1,35 @@
 ---
 import Base from '../layouts/Base.astro';
+import { accomplishments } from '../data/accomplishments';
 ---
 <Base title="About" current="about">
-  <main class="card punched">
+  <main class="card">
     <div class="meta"><span>CALL NO. 11.12.4 L</span></div>
     <div class="section-head"><h1 style="font-size: 32px">About</h1></div>
     <div class="prose">
       <p>[A short paragraph about you.]</p>
     </div>
   </main>
+
+  <section class="card punched" aria-labelledby="acc-h">
+    <div class="section-head"><h2 id="acc-h">ACCOMPLISHMENTS</h2></div>
+    {accomplishments.map((group) => (
+      <div class="acc-group">
+        <div class="acc-head">
+          {group.icon
+            ? <img class="acc-icon" src={group.icon} alt="" width="48" height="48" />
+            : <span class="acc-icon acc-monogram" aria-hidden="true">{group.monogram}</span>}
+          <div>
+            <h3>{group.institution}</h3>
+            <span class="label">{group.years}</span>
+          </div>
+        </div>
+        <div class="ledger acc">
+          {group.items.map((item) => (
+            <div class="row"><span><span class="stamp">{item.year}</span></span><span>{item.text}</span></div>
+          ))}
+        </div>
+      </div>
+    ))}
+  </section>
 </Base>
