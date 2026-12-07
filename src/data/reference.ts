@@ -6,29 +6,34 @@ export const reference = [
   {
     topic: 'Philosophy',
     items: [
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
+      { title: 'Little History of Philosophy', url: '#', note: '[Why you like it]', type: 'BOOK' },
+      { title: 'Plato at the Googleplex', url: '#', note: '[Why you like it]', type: 'BOOK' },
+      { title: 'Any Oxford Press Little Introduction books', url: '#', note: '[Why you like it]', type: 'BOOK' },
+      { title: 'Philosophy Bites', url: '#', note: '[Why you like it]', type: 'PODCAST' },
     ],
   },
   {
     topic: 'Data Science',
     items: [
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
+      { title: 'MIT OpenCourseware Intro to Data Science', url: '#', note: '[Why you like it]', type: 'COURSE' },
+      { title: 'Seeing Theory (Statistics)', url: '#', note: '[Why you like it]', type: 'WEBSITE' },
+      { title: 'Data Science from Scratch', url: '#', note: '[Why you like it]', type: 'BOOK' },
+      { title: 'The Lady Tasting Tea', url: '#', note: '[Why you like it]', type: 'BOOK' },
     ],
   },
   {
     topic: 'Economics',
     items: [
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
+      { title: 'Kylas Blog', url: '#', note: '[Why you like it]', type: 'BLOG' },
+      { title: 'Of Dollars and Data', url: '#', note: '[Why you like it]', type: 'BLOG' },
+      { title: 'The Economist', url: '#', note: '[Why you like it]', type: 'NEWSPAPER' },
     ],
   },
   {
     topic: 'Self Improvement',
     items: [
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
+      { title: '7 Habits of Highly Effective People', url: '#', note: '[Why you like it]', type: 'BOOK' },
+      { title: 'A Calendar of Wisdom', url: '#', note: '[Why you like it]', type: 'BOOK' },
     ],
   },
 ];
