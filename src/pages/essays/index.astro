@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import Ledger from '../../components/Ledger.astro';
+import { getEssays } from '../../lib';
+const essays = await getEssays();
+---
+<Base title="Essays" current="essays">
+  <main class="card punched">
+    <div class="meta"><span>CALL NO. 100 L</span><span>{essays.length} {essays.length === 1 ? 'ESSAY' : 'ESSAYS'} ON FILE</span></div>
+    <div class="section-head"><h1 style="font-size: 32px">Essays</h1></div>
+    <Ledger essays={essays} blanks={3} />
+  </main>
+</Base>

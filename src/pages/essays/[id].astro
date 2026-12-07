@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import { render } from 'astro:content';
+import { getEssays, stamp } from '../../lib';
+
+export async function getStaticPaths() {
+  const essays = await getEssays();
+  return essays.map((essay, i) => ({
+    params: { id: essay.id },
+    props: { essay, newer: essays[i - 1], older: essays[i + 1], number: essays.length - i },
+  }));
+}
+const { essay, newer, older, number } = Astro.props;
+const { Content } = await render(essay);
+const words = (essay.body ?? '').split(/\s+/).filter(Boolean).length;
+const minutes = Math.max(1, Math.round(words / 230));
+---
+<Base title={essay.data.title} description={essay.data.description} current="essays">
+  <article class="card punched">
+    <div class="meta"><span>SHELF: {essay.data.shelf}</span><span>ESSAY NO. {String(number).padStart(3, '0')}</span></div>
+    <header class="essay-head">
+      <h1>{essay.data.title}</h1>
+      <div class="byline">
+        <span>BY MATTHEW LANSDELL</span>
+        <time class="stamp boxed" style="transform: rotate(-2deg)" datetime={essay.data.date.toISOString().slice(0, 10)}>{stamp(essay.data.date)}</time>
+        <span>{minutes} MIN READ</span>
+      </div>
+    </header>
+    <div class="prose"><Content /></div>
+    <nav class="pager" aria-label="More essays">
+      {older ? <a href={`/essays/${older.id}/`}>← {older.data.title}</a> : <span></span>}
+      {newer ? <a href={`/essays/${newer.id}/`}>{newer.data.title} →</a> : <a href="/essays/">All essays →</a>}
+    </nav>
+  </article>
+</Base>

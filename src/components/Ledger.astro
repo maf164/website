@@ -1,0 +1,18 @@
+---
+import { stamp, tilt } from '../lib';
+interface Props { essays: any[]; blanks?: number; }
+const { essays, blanks = 2 } = Astro.props;
+---
+<div class="ledger">
+  <div class="row head" aria-hidden="true"><span>DATE DUE</span><span>TITLE</span><span>SHELF</span></div>
+  {essays.map((e) => (
+    <a class="row" href={`/essays/${e.id}/`}>
+      <span><time class="stamp" datetime={e.data.date.toISOString().slice(0, 10)} style={`transform: rotate(${tilt(e.id)}deg)`}>{stamp(e.data.date)}</time></span>
+      <span>{e.data.title}</span>
+      <span>{e.data.shelf}</span>
+    </a>
+  ))}
+  {Array.from({ length: blanks }).map(() => (
+    <div class="row blank" aria-hidden="true"><span></span><span></span><span></span></div>
+  ))}
+</div>
