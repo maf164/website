@@ -6,7 +6,7 @@ const essays = await getEssays();
 ---
 <Base title="Essays" current="essays">
   <main class="card punched">
-    <div class="meta"><span>CALL NO. 11.12.2 L</span><span>{essays.length} {essays.length === 1 ? 'ESSAY' : 'ESSAYS'} ON FILE</span></div>
+    <div class="meta"><span>{essays.length} {essays.length === 1 ? 'ESSAY' : 'ESSAYS'} ON FILE</span></div>
     <div class="section-head"><h1 style="font-size: 32px">Essays</h1></div>
     <div class="prose essays-note">
       <p>This blog contains pieces of writing that are 100% by me and 100% for me. I write each word and I will often come back to pieces to reflect on how I felt then and how I feel now.</p>
