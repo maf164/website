@@ -24,4 +24,11 @@ export const reference = [
       { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
     ],
   },
+  {
+    topic: 'Self Improvement',
+    items: [
+      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
+      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
+    ],
+  },
 ];
