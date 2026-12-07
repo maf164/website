@@ -4,7 +4,6 @@ date: 2025-10-12
 shelf: "BOOKS"
 ---
 
-![Like Sisyphus, Are We Engaging in the Futile? - outreachmagazine.com](https://substack-post-media.s3.amazonaws.com/public/images/0e64b908-64cf-4b07-a8b2-f8d73674869c_1021x640.jpeg)
 
 I recently finished Albert Camus’ *The Myth of Sisyphus* and wanted to share my thoughts. I had picked up this book because the thesis and subject matter of finding meaning in life felt particularly important given the uncertainty around AI and the future of traditional human labor. In this article I will give a quick summary of the book, chat about my reactions, and discuss some of the actionable items that I have taken away. There is a lot to take from Camus’ ability to reason to meaninglessness and then reason back out to an optimistic view of the value (but not necessarily meaning) of life that can help provide reassurance in a world that is growing more automated.
 

@@ -15,15 +15,14 @@ const { Content } = await render(essay);
 const words = (essay.body ?? '').split(/\s+/).filter(Boolean).length;
 const minutes = Math.max(1, Math.round(words / 230));
 ---
-<Base title={essay.data.title} description={essay.data.description} current="essays">
+<Base paper title={essay.data.title} description={essay.data.description} current="essays">
   <article class="card punched">
-    <div class="meta"><span>SHELF: {essay.data.shelf}</span><span>ESSAY NO. {String(number).padStart(3, '0')}</span></div>
     <header class="essay-head">
       <h1>{essay.data.title}</h1>
       <div class="byline">
         <span>BY MATTHEW LANSDELL</span>
         <time class="stamp boxed" style="transform: rotate(-2deg)" datetime={essay.data.date.toISOString().slice(0, 10)}>{stamp(essay.data.date)}</time>
-        <span>{minutes} MIN READ</span>
+        <span>{minutes} MIN READ · {essay.data.shelf}</span>
       </div>
     </header>
     <div class="prose"><Content /></div>

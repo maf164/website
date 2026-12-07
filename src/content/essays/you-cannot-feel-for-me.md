@@ -4,7 +4,6 @@ date: 2026-03-01
 shelf: "PHIL."
 ---
 
-![Vintage Old World Map And Ships Free Stock Photo - Public Domain Pictures](https://substack-post-media.s3.amazonaws.com/public/images/6a7e89c0-1038-4bf3-9bb1-f7eaf0912388_615x615.jpeg)
 
 There’s a lot going on right now. This post is going to focus on AI.
 

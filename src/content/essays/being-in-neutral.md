@@ -4,7 +4,6 @@ date: 2026-11-08
 shelf: "PHIL."
 ---
 
-![Photography of Tom Talbott, Jr. - Stillness](https://substack-post-media.s3.amazonaws.com/public/images/20ec91c2-a6f2-4052-98f4-5db9f6699c96_1600x1067.jpeg)
 
 Apologies for the large gap since my prior post, dear readers. It has been quite the year. I am hoping to get back on a more regular schedule from here on out.
 

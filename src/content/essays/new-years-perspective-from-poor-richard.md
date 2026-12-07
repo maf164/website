@@ -4,7 +4,6 @@ date: 2026-01-11
 shelf: "BOOKS"
 ---
 
-![The Benjamin Franklin Method: How to (Actually) Be a Better Writer | |  Observer](https://substack-post-media.s3.amazonaws.com/public/images/4fde95f8-ae28-48e5-818a-02cbf677b1d7_1024x538.png)
 
 A quick (and late) post for December. I got a copy of some of the best sayings from the various versions of Ben Franklin’s Poor Richard’s Almanack. I figured I would share my top 5 favorite and least favorite sayings from this collection here.
 

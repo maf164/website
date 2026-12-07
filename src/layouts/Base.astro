@@ -5,8 +5,8 @@ import '@fontsource/ibm-plex-sans/600.css';
 import '@fontsource/ibm-plex-mono/500.css';
 import '../styles/global.css';
 
-interface Props { title?: string; description?: string; current?: 'home' | 'essays' | 'reference' | 'about'; }
-const { title, description = 'Essays by Matthew Lansdell.', current } = Astro.props;
+interface Props { paper?: boolean; title?: string; description?: string; current?: 'home' | 'essays' | 'reference' | 'about'; }
+const { title, description = 'Essays by Matthew Lansdell.', current, paper = false } = Astro.props;
 const fullTitle = title ? `${title} — Matthew Lansdell` : 'Matthew Lansdell';
 const tabs = [
   { key: 'home', href: '/', label: 'HOME' },
@@ -29,7 +29,7 @@ const tabs = [
     <meta property="og:type" content="website" />
   </head>
   <body>
-    <div class="desk">
+    <div class="desk" data-paper={paper ? "" : undefined}>
       <div class="wrap">
         <nav class="tabs" aria-label="Main">
           {tabs.map((t) => (
@@ -38,7 +38,7 @@ const tabs = [
         </nav>
         <slot />
         <footer class="site">
-          <span>© {new Date().getFullYear()} Matthew Lansdell</span>
+          <span>© {new Date().getFullYear()} MATTHEW LANSDELL</span>
         </footer>
       </div>
     </div>

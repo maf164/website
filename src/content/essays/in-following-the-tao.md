@@ -4,7 +4,6 @@ date: 2025-11-23
 shelf: "BOOKS"
 ---
 
-![Peaceful Stream Flowing through the Woods · Free Stock Photo](https://substack-post-media.s3.amazonaws.com/public/images/07cd68b9-50a8-4d1d-8764-a89146d9ac7b_1125x750.jpeg)
 
 Slightly different style post today. I read Lao Tzu’s Tao Te Ching earlier this year and found it very powerful, but when I saw it on my shelf this week I struggled to remember the key takeaways from it. When I picked up my copy and read through some of my notes that I had scrawled as I was reading it, I decided to create a post here with some of my key takeaways from the book.
 

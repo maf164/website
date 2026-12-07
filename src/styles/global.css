@@ -18,6 +18,8 @@
 
 * { box-sizing: border-box; }
 html { background: var(--desk); }
+/* Essay pages: paler paper for long reading */
+.desk[data-paper] { --card: #f8f1de; }
 body { margin: 0; font-family: var(--sans); color: var(--ink); -webkit-font-smoothing: antialiased; }
 a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--red-hover); }
@@ -36,8 +38,8 @@ a:hover { color: var(--red-hover); }
 .card.punched { padding-bottom: 64px; }
 .card.punched::after { content: ''; position: absolute; left: 50%; bottom: 20px; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: var(--desk); box-shadow: inset 0 1px 2px rgba(60, 45, 20, 0.35); }
 
-.meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 13px; letter-spacing: 0.06em; color: var(--label); }
-.label { font-size: 13px; letter-spacing: 0.06em; color: var(--label); }
+.meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 12px; letter-spacing: 0.08em; color: var(--label); }
+.label { font-size: 12px; letter-spacing: 0.08em; color: var(--label); }
 
 .catalog { border-top: 2px solid var(--red); border-bottom: 1px solid var(--red); padding: 14px 0 12px; display: grid; grid-template-columns: 90px minmax(0, 1fr); row-gap: 8px; align-items: baseline; }
 h1, h2 { font-family: var(--mono); font-weight: 500; margin: 0; }
@@ -45,7 +47,7 @@ h1, h2 { font-family: var(--mono); font-weight: 500; margin: 0; }
 .tagline { font-size: 18px; }
 
 .intro { margin: 0; font-size: 18px; line-height: 1.6; max-width: 620px; }
-.links { margin: 0; font-size: 15px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.links { margin: 0; font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
 
 .section-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: -8px; }
 .section-head h2 { font-size: 24px; letter-spacing: 0.04em; }
@@ -57,7 +59,7 @@ h1, h2 { font-family: var(--mono); font-weight: 500; margin: 0; }
 .ledger .row > span { padding: 10px 12px; display: flex; align-items: center; }
 .ledger .row > span:first-child { padding-left: 0; border-right: 1px solid var(--red); }
 .ledger .row > span:nth-child(2) { border-right: 1px solid var(--red); font-size: 17px; }
-.ledger .row > span:last-child { padding-right: 0; font-size: 13px; color: var(--label); }
+.ledger .row > span:last-child { padding-right: 0; font-size: 12px; letter-spacing: 0.08em; color: var(--label); }
 .ledger .head { border-top: 2px solid var(--red); min-height: 0; }
 .ledger .head > span { font-size: 12px !important; letter-spacing: 0.08em; color: var(--label); padding-top: 8px; padding-bottom: 6px; }
 .ledger .blank { height: 44px; min-height: 44px; }
@@ -70,7 +72,7 @@ a.row:hover > span:nth-child(2) { color: var(--red-hover); text-decoration: unde
 /* Essay page */
 .essay-head { border-top: 2px solid var(--red); border-bottom: 1px solid var(--red); padding: 16px 0 14px; display: flex; flex-direction: column; gap: 12px; }
 .essay-head h1 { font-size: 34px; line-height: 1.2; }
-.byline { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; font-size: 14px; color: var(--label); }
+.byline { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; font-size: 12px; letter-spacing: 0.08em; color: var(--label); }
 .prose { font-size: 18px; line-height: 1.75; max-width: 640px; }
 .prose > * { margin: 0 0 18px; }
 .prose h2 { font-size: 22px; margin-top: 30px; letter-spacing: 0.02em; }
@@ -79,7 +81,7 @@ a.row:hover > span:nth-child(2) { color: var(--red-hover); text-decoration: unde
 .prose code { font-family: var(--mono); font-size: 0.9em; }
 .pager { border-top: 1px solid var(--rule); padding-top: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 14px; }
 
-footer.site { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 13px; color: var(--label); padding: 0 4px; }
+footer.site { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 12px; letter-spacing: 0.08em; color: var(--label); padding: 0 4px; }
 
 @media (max-width: 560px) {
   :root { --pad: 20px; }
@@ -107,10 +109,10 @@ footer.site { display: flex; justify-content: space-between; flex-wrap: wrap; ga
 
 /* Reference page */
 .ref-stamp { color: var(--red-hover); border: 1.5px solid var(--red-hover); padding: 2px 8px; transform: rotate(2deg); font-size: 12px; letter-spacing: 0.08em; }
-.ref-note { margin: -6px 0 0; font-size: 15px; color: var(--ink-soft); }
+.ref-note { margin: -6px 0 0; font-size: 14px; color: var(--ink-soft); }
 .ledger.ref .row { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr) 80px; }
 .ledger.ref .row > span:first-child { font-size: 17px; }
-.ledger.ref .row > span:nth-child(2) { font-size: 15px; color: var(--ink-soft); }
+.ledger.ref .row > span:nth-child(2) { font-size: 14px; color: var(--ink-soft); }
 @media (max-width: 560px) {
   .ledger.ref .row { grid-template-columns: minmax(0, 1fr) 64px; }
   .ledger.ref .row > span:first-child { grid-column: 1; grid-row: 1; padding-bottom: 0; border-right: 1px solid var(--red); }
