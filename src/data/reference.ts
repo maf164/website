@@ -4,19 +4,24 @@
 
 export const reference = [
   {
-    topic: '[Topic one]',
-    note: '[Optional one-line note about this section.]',
+    topic: 'Philosophy',
     items: [
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: 'BOOK' },
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: 'SITE' },
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: 'PODCAST' },
+      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
+      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
     ],
   },
   {
-    topic: '[Topic two]',
+    topic: 'Data Science',
     items: [
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: 'BOOK' },
-      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: 'PAPER' },
+      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
+      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
+    ],
+  },
+  {
+    topic: 'Economics',
+    items: [
+      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
+      { title: '[Resource name]', url: '#', note: '[Why you like it]', type: '[TYPE]' },
     ],
   },
 ];
