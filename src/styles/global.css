@@ -131,3 +131,4 @@ footer.site { display: flex; justify-content: space-between; flex-wrap: wrap; ga
 .ledger.acc .row { grid-template-columns: minmax(0, 1fr); min-height: 44px; }
 .ledger.acc .row > span:last-child { gap: 12px; align-items: flex-start; border-right: none; font-size: 16px; line-height: 1.5; color: var(--ink); padding: 10px 0; letter-spacing: normal; }
 .ledger.acc .icon { flex: none; color: var(--stamp); margin-top: 3px; }
+footer.site a { color: inherit; }
