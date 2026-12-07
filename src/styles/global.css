@@ -95,3 +95,8 @@ footer.site { display: flex; justify-content: space-between; flex-wrap: wrap; ga
   .ledger .row > span:last-child { font-size: 11px; padding-left: 8px; }
   .essay-head h1 { font-size: 28px; }
 }
+
+/* Note at the top of the essays page */
+.essays-note { font-size: 17px; line-height: 1.7; }
+.essays-note > p:last-child { margin-bottom: 0; }
+.essays-note .signoff { font-family: var(--mono); font-weight: 500; }
