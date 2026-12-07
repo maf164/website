@@ -17,7 +17,7 @@ import { reference } from '../data/reference';
         <div class="row head" aria-hidden="true"><span>TITLE</span><span>NOTES</span><span>TYPE</span></div>
         {section.items.map((item) => (
           <div class="row">
-            <span>{item.url ? <a href={item.url} rel="noopener">{item.title}</a> : item.title}</span>
+            <span>{item.url ? <a href={item.url} target="_blank" rel="noopener noreferrer">{item.title}</a> : item.title}</span>
             <span>{item.note}</span>
             <span>{item.type}</span>
           </div>
