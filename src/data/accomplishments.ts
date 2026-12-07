@@ -24,7 +24,7 @@ export const accomplishments = [
     items: [
       { icon: 'degree', text: 'Graduated with a First Class honours degree in Psychology and Philosophy' },
       { icon: 'award', text: 'Awarded the Malcolm Jeeves Award for Top Performer in Senior Honours Psychology' },
-      { icon: 'star', text: 'Received honorary life membership from the Students Union for extraordinary contributions to enhancing the student experience' },
+      { icon: 'award', text: 'Received honorary life membership from the Students Union for extraordinary contributions to enhancing the student experience' },
     ],
   },
 ];
