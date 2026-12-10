@@ -1,0 +1,41 @@
+# matthew-lansdell.com
+# Search engines (Google, Bing, DuckDuckGo, etc.) may index the site.
+# AI training crawlers, AI agents and data scrapers are asked to stay out.
+# Note: robots.txt is a request. Well-behaved bots follow it; others may not.
+
+# --- AI model training and dataset crawlers ---
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: FacebookBot
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: Omgilibot
+User-agent: Timpibot
+User-agent: ImagesiftBot
+User-agent: AI2Bot
+User-agent: PanguBot
+User-agent: img2dataset
+# --- AI search and AI agents ---
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: YouBot
+Disallow: /
+
+# --- Everyone else (including regular search engines) ---
+User-agent: *
+Allow: /
+
+Sitemap: https://matthew-lansdell.com/sitemap-index.xml
